@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B1D3A"><title>Toró | Cadastrar ocorrência</title><link rel="stylesheet" href="../css/global.css"><link rel="stylesheet" href="../css/ocorrencias.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/responsive.css"><script src="../js/storage.js"></script><script>document.documentElement.dataset.allowed = Toro.guard("usuario",false)?'yes':'no';</script><style>html[data-allowed=no] body{display:none}</style><link href="https://api.mapbox.com/mapbox-gl-js/v3.33.0/mapbox-gl.css" rel="stylesheet"><script src="https://api.mapbox.com/mapbox-gl-js/v3.33.0/mapbox-gl.js"></script></head><body class="" data-role="usuario" data-entry="false" data-title="Cadastrar ocorrência"><header id="toro-header"></header><div id="toro-shell"><nav id="toro-nav" aria-label="Navegação principal"></nav><main id="toro-main"><a id="toro-back" href="#">← Voltar</a><section class="painel painel-formulario" id="painelFormulario">
+<div class="titulo-cadastro">
+<div class="texto-titulo">
+<h1 id="tituloFormulario">Nova ocorrência</h1>
+<p>Preencha os dados abaixo.</p>
+</div>
+<span class="aviso-obrigatorio">* obrigatório</span>
+</div>
+<form id="formularioOcorrencia">
+<div class="grade-formulario">
+<label for="tipoOcorrencia">Tipo da ocorrência *
+            <select id="tipoOcorrencia" name="type" required="">
+<option value="">Selecione</option>
+<option>Alagamento</option>
+<option>Deslizamento</option>
+<option>Enchente</option>
+<option>Queda de árvore</option>
+<option>Desabamento</option>
+<option>Risco estrutural</option>
+<option>Outro</option>
+</select>
+</label>
+<label for="localOcorrencia">Local da ocorrência *
+            <input id="localOcorrencia" maxlength="180" name="location" placeholder="Ex.: Av. Tereza Cristina, Centro" required="" type="text"/>
+</label>
+<label for="dataOcorrencia">Data *
+            <input id="dataOcorrencia" name="date" required="" type="date"/>
+</label>
+<label for="nivelRisco">Nível de risco *
+            <select id="nivelRisco" name="risk" required="">
+<option value="">Selecione</option>
+<option value="Baixo">Baixo — Atenção</option>
+<option value="Moderado">Médio — Alerta</option>
+<option value="Alto">Alto — Emergência</option>
+<option value="Crítico">Alto — Emergência (Crítico)</option>
+</select>
+</label>
+<label class="largura-total" for="descricaoOcorrencia">Descrição da ocorrência *
+            <textarea id="descricaoOcorrencia" maxlength="500" name="description" placeholder="Descreva o que aconteceu, possíveis impactos e outras informações importantes." required="" rows="4"></textarea>
+<span class="contador-caracteres"><span id="contadorDescricao">0</span>/500</span>
+</label>
+<div class="largura-total">
+<label for="campoImagem">Imagem da ocorrência</label>
+<p class="texto-ajuda">Anexe uma foto para documentar a ocorrência. A imagem será otimizada antes de salvar.
+            </p>
+<input accept="image/*" class="campo-arquivo" id="campoImagem" name="image" type="file"/>
+<div class="pre-visualizacao-imagem" hidden="" id="areaPreviaImagem">
+<img alt="Prévia da imagem anexada" id="previaImagem"/>
+<button class="botao botao-remover" id="botaoRemoverImagem" type="button">Remover imagem</button>
+</div>
+</div>
+<div class="largura-total" id="geo-fields"></div></div>
+<div class="acoes-formulario">
+<button class="botao botao-secundario" id="botaoLimpar" type="reset">Limpar</button>
+<button class="botao botao-cadastrar" id="botaoCadastrar" type="submit">Cadastrar ocorrência</button>
+<button class="botao botao-secundario" hidden="" id="botaoCancelarEdicao" type="button">Cancelar edição</button>
+</div>
+<p aria-live="polite" class="mensagem-formulario" id="mensagemFormulario" role="status"></p>
+</form>
+</section></main></div><div id="toro-toast" role="status" hidden></div><script src="../js/navigation.js"></script><script src="../js/notificacoes.js"></script><script src="../js/ocorrencias.js"></script><script src="../js/sos.js"></script><script src="../js/back.js"></script></body></html>
