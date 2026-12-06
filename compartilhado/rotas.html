@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B1D3A"><title>Toró | Rotas e pontos seguros</title><link rel="stylesheet" href="../css/global.css"><link rel="stylesheet" href="../css/mapa.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/responsive.css"><script src="../js/storage.js"></script><script>document.documentElement.dataset.allowed = Toro.guard("compartilhado",false)?'yes':'no';</script><style>html[data-allowed=no] body{display:none}</style><link href="https://api.mapbox.com/mapbox-gl-js/v3.33.0/mapbox-gl.css" rel="stylesheet"><script src="https://api.mapbox.com/mapbox-gl-js/v3.33.0/mapbox-gl.js"></script></head><body class="pagina-rotas" data-role="compartilhado" data-entry="false" data-title="Rotas e pontos seguros"><header id="toro-header"></header><div id="toro-shell"><nav id="toro-nav" aria-label="Navegação principal"></nav><main id="toro-main"><a id="toro-back" href="#">← Voltar</a><div id="tela">
+
+
+
+
+<main class="main-content"><section class="page-heading"><h2>Mapa de rotas</h2><p>Consulte rotas de evacuação e pontos de abrigo para orientar seu deslocamento em situações de risco.</p></section>
+<section class="summary-grid" aria-label="Indicadores de rotas"><article class="summary-card"><div class="summary-icon" style="--indicator:#EF4444" aria-hidden="true"></div><div><p>Alto / crítico</p><strong id="total-emergencia">0</strong></div></article><article class="summary-card"><div class="summary-icon" style="--indicator:#F97316" aria-hidden="true"></div><div><p>Médio / moderado</p><strong id="total-alerta">0</strong></div></article><article class="summary-card"><div class="summary-icon" style="--indicator:#16A34A" aria-hidden="true"></div><div><p>Baixo</p><strong id="total-baixo">0</strong></div></article><article class="summary-card"><div class="summary-icon" style="--indicator:#F59E0B" aria-hidden="true"></div><div><p>Pontos de abrigo</p><strong id="total-abrigos">0</strong></div></article><article class="summary-card"><div class="summary-icon" style="--indicator:#2563EB" aria-hidden="true"></div><div><p>Rotas de evacuação</p><strong id="total-rotas">0</strong></div></article></section>
+
+<div class="content-grid">
+
+<div class="map-card">
+<div class="section-header">
+<div>
+<h3>Mapa</h3>
+</div>
+<button class="botao-mapa" id="btn-centralizar" type="button">
+<i class="fa-solid fa-crosshairs"></i> Centralizar
+                        </button>
+</div>
+<div aria-label="Mapa interativo Toró" id="map"></div>
+<div class="map-legend" aria-label="Legenda do mapa">
+<span class="legend-item"><i class="legend-dot emergencia"></i> Alto / crítico</span>
+<span class="legend-item"><i class="legend-dot alerta"></i> Médio / moderado</span>
+<span class="legend-item"><i class="legend-dot atencao"></i> Baixo</span>
+<span class="legend-item"><i class="legend-dot abrigo"></i> Pontos de abrigo</span>
+<span class="legend-item"><i class="legend-dot rota"></i> Rotas de evacuação</span>
+</div>
+<section class="toro-panel route-origin"><label class="current-location"><strong>LOCALIZAÇÃO ATUAL</strong><output id="current-location" role="status" aria-live="polite">Aguardando autorização de localização…</output></label><div class="toro-fields"><label>Latitude<input id="origem-lat" readonly type="number" step="any" min="-90" max="90"></label><label>Longitude<input id="origem-lng" readonly type="number" step="any" min="-180" max="180"></label></div><p id="map-error" role="status" class="toro-muted"></p></section>
+</div>
+
+
+</div>
+
+
+<section class="list-card" style="margin-top: 24px;">
+<div class="section-header list-heading">
+<div>
+<h3>Alertas e pontos próximos</h3>
+<p>Dados armazenados neste navegador</p>
+</div>
+</div>
+<nav id="menu-inferior" style="position:static">
+<button class="item-menu ativo" id="menuAlertas">Alertas e riscos</button>
+<button class="item-menu" id="menuAbrigos">Pontos de abrigo</button>
+<button class="item-menu" id="menuRotas">Rotas de fuga</button>
+
+</nav><div id="lista-alertas" hidden></div><h4 id="titulo-painel-lateral"></h4><div id="detalhes-alerta" aria-live="polite"></div>
+</section>
+</main>
+
+
+</div></main></div><div id="toro-toast" role="status" hidden></div><script src="../js/navigation.js"></script><script src="../js/notificacoes.js"></script><script src="../js/rotas.js"></script><script src="../js/sos.js"></script><script src="../js/back.js"></script></body></html>
