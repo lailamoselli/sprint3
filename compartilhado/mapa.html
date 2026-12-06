@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B1D3A"><title>Toró | Mapa de alertas e riscos</title><link rel="stylesheet" href="../css/global.css"><link rel="stylesheet" href="../css/mapa.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/responsive.css"><script src="../js/storage.js"></script><script>document.documentElement.dataset.allowed = Toro.guard("compartilhado",false)?'yes':'no';</script><style>html[data-allowed=no] body{display:none}</style><link href="https://api.mapbox.com/mapbox-gl-js/v3.33.0/mapbox-gl.css" rel="stylesheet"><script src="https://api.mapbox.com/mapbox-gl-js/v3.33.0/mapbox-gl.js"></script></head><body class="pagina-mapa" data-role="compartilhado" data-entry="false" data-title="Mapa de alertas e riscos"><header id="toro-header"></header><div id="toro-shell"><nav id="toro-nav" aria-label="Navegação principal"></nav><main id="toro-main"><p id="map-error" role="status" hidden></p><div class="container">
+
+<section class="page-heading">
+<div>
+<h2>Mapa de alertas e riscos</h2>
+<p>Consulte alertas, ocorrências e áreas de risco.</p>
+</div>
+</section>
+<section class="summary">
+<article class="summary-card">
+<div class="summary-icon total-icon">
+<i class="fa-solid fa-bell"></i>
+</div>
+<div>
+<p>Registros no mapa</p>
+<strong id="total-alertas">0</strong>
+</div>
+</article>
+<article class="summary-card">
+<div class="summary-icon alto-icon">
+<i class="fa-solid fa-triangle-exclamation"></i>
+</div>
+<div>
+<p>Alto / crítico</p>
+<strong id="total-alto">0</strong>
+</div>
+</article>
+<article class="summary-card">
+<div class="summary-icon medio-icon">
+<i class="fa-solid fa-circle-exclamation"></i>
+</div>
+<div>
+<p>Médio / moderado</p>
+<strong id="total-medio">0</strong>
+</div>
+</article>
+<article class="summary-card">
+<div class="summary-icon baixo-icon">
+<i class="fa-solid fa-circle-info"></i>
+</div>
+<div>
+<p>Baixo</p>
+<strong id="total-baixo">0</strong>
+</div>
+</article>
+</section>
+<section class="content-grid">
+<div class="map-card">
+<div class="section-header">
+<div>
+<h3>Mapa</h3><a id="agent-routes" class="toro-button secondary" href="rotas.html" hidden>Rotas e pontos de abrigo</a>
+</div>
+<button class="icon-button" id="btn-centralizar" title="Centralizar mapa" type="button">
+<i class="fa-solid fa-crosshairs"></i> Centralizar
+</button>
+</div>
+<div aria-label="Mapa interativo de alertas geológicos" id="map"></div>
+<div class="map-legend" aria-label="Legenda do mapa">
+<span class="legend-item"><i class="legend-dot emergencia"></i> Alto / crítico</span>
+<span class="legend-item"><i class="legend-dot alerta"></i> Médio / moderado</span>
+<span class="legend-item"><i class="legend-dot atencao"></i> Baixo</span>
+<span class="legend-item"><i class="legend-dot abrigo"></i> Pontos de abrigo</span>
+<span class="legend-item"><i class="legend-dot rota"></i> Rotas de evacuação</span>
+</div>
+<section class="toro-panel route-origin map-location-panel">
+<label class="current-location"><strong>LOCALIZAÇÃO ATUAL</strong><output id="current-location" role="status" aria-live="polite">Aguardando autorização de localização…</output></label>
+<div class="toro-fields">
+<label>Latitude<input id="origem-lat" readonly type="number" step="any" min="-90" max="90"></label>
+<label>Longitude<input id="origem-lng" readonly type="number" step="any" min="-180" max="180"></label>
+</div>
+</section>
+</div>
+<aside class="details-card">
+<div class="section-header">
+<div>
+<h3>Detalhes do alerta</h3>
+<p>Selecione um marcador no mapa.</p>
+</div>
+</div>
+<div aria-live="polite" id="detalhes-alerta">
+<div class="empty-state">
+<i class="fa-solid fa-location-dot"></i>
+<h4>Nenhum alerta selecionado</h4>
+<p>Clique em um dos marcadores para consultar a localização, o nível de risco e a descrição do risco.</p>
+</div>
+</div>
+
+</aside>
+<section class="list-card">
+<div class="section-header list-heading">
+<div>
+<h3>Alertas registrados</h3>
+<p>Consulte os alertas disponíveis no mapa.</p>
+</div>
+<label class="filter-control">
+<i class="fa-solid fa-filter"></i>
+<select aria-label="Filtrar por nível de risco" id="filtro-gravidade">
+<option value="todos">Todos</option>
+<option value="alto">Alto — Emergência</option>
+<option value="medio">Médio — Alerta</option>
+<option value="baixo">Baixo — Atenção</option>
+</select>
+</label>
+</div>
+<div class="table-responsive">
+<table>
+<thead>
+<tr>
+<th>Alerta</th>
+<th>Localização</th>
+<th>Nível de risco</th>
+
+</tr>
+</thead>
+<tbody id="lista-alertas"></tbody>
+</table>
+</div>
+</section>
+</section>
+
+</div></main></div><div id="toro-toast" role="status" hidden></div><script src="../js/navigation.js"></script><script src="../js/notificacoes.js"></script><script src="../js/mapa.js"></script><script src="../js/sos.js"></script></body></html>

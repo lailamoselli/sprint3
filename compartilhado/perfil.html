@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#0B1D3A" name="theme-color"/><title>Toró | Perfil</title><link href="../css/global.css" rel="stylesheet"/><link href="../css/perfil.css" rel="stylesheet"/><link href="../css/layout.css" rel="stylesheet"/><link href="../css/responsive.css" rel="stylesheet"/><script src="../js/storage.js"></script><script>document.documentElement.dataset.allowed = Toro.guard("compartilhado",false)?'yes':'no';</script><style>html[data-allowed=no] body{display:none}</style><style>
+#toro-main .profile-sidebar-column{min-width:0;align-self:start}
+#toro-main .profile-sidebar-column>.sidebar{display:flex;flex-direction:column;flex-wrap:nowrap;align-self:start;gap:8px}
+#toro-main .profile-sidebar-column .sidebar .side-item{flex:0 0 auto;width:100%;text-align:left}
+#toro-main .profile-sidebar-column .mini-user{flex:0 0 auto}
+#toro-main .profile-sidebar-column>#toro-back{display:table;width:max-content;margin:24px 0 12px}
+#toro-main .profile-sidebar-column .profile-secondary .side-item.active{background:#EFF3F9;color:#0B1D3A}
+#page-contato .info-card{overflow-wrap:anywhere}
+                                   
+#toro-main .profile-sidebar-column{position:sticky;top:12px;display:flex;flex-direction:column;max-height:calc(100dvh - 24px)}
+#toro-main .profile-sidebar-column>.sidebar{position:static;overflow-y:auto;min-height:0;width:100%}
+#toro-main .profile-sidebar-column>#toro-back{flex-shrink:0;align-self:flex-start}
+#profile-menu-toggle{display:none}
+#profile-menu-options{display:contents}
+#page-contato #support-form{display:grid;gap:12px;margin:12px 0 20px}
+#page-contato #support-form label{display:grid;gap:6px;font-weight:600;color:#0B1D3A;min-width:0}
+#page-contato #support-form input,#page-contato #support-form select,#page-contato #support-form textarea{width:100%;min-width:0;border:1px solid #d6e0e8;border-radius:8px;padding:12px;background:white;color:#0B1D3A;font:inherit}
+#page-contato #support-form textarea{min-height:112px;resize:vertical}
+#page-contato #support-form button{justify-self:start}
+#support-result:empty{display:none}
+@media(max-width:800px){
+ #toro-main .profile-sidebar-column{position:static;max-height:none}
+ #toro-main .profile-sidebar-column>.sidebar{overflow:visible}
+ #profile-menu-toggle{display:flex;align-items:center;gap:10px;min-height:44px;width:100%;padding:10px 8px;color:#0B1D3A;background:#EFF3F9;border:1px solid #d6e0e8;border-radius:8px;font:inherit;font-weight:700;cursor:pointer;text-align:left}
+ #profile-menu-toggle svg{flex:none}
+ #profile-menu-options{display:none}
+ #profile-menu-toggle[aria-expanded=true]+#profile-menu-options{display:contents}
+ #toro-main .profile-sidebar-column>#toro-back{position:fixed;left:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:1001;margin:0;box-shadow:0 2px 8px #0b1d3a22}
+ #toro-main .app-layout{padding-bottom:66px}
+}
+</style></head><body class="" data-entry="false" data-role="compartilhado" data-title="Perfil"><header id="toro-header"></header><div id="toro-shell"><nav aria-label="Navegação principal" id="toro-nav"></nav><main id="toro-main"><a href="#" id="toro-back">← Voltar</a><div class="pagina">
+<div class="app-layout">
+<div class="profile-sidebar-column"><aside class="painel sidebar">
+<div class="mini-user">
+<div class="avatar" id="miniAvatar">T</div>
+<div><strong id="miniName">Usuário Toró</strong><small id="miniEmail">usuario@email.com</small>
+</div>
+</div>
+<button id="profile-menu-toggle" type="button" aria-expanded="false" aria-controls="profile-menu-options"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Minha conta</button><div id="profile-menu-options"><p class="side-label">MINHA CONTA</p><button class="side-item active" data-page="perfil"><span class="side-item-title">Meu perfil</span><small>Dados pessoais e edição da
+                        conta.</small></button><button class="side-item" data-page="regiao"><span class="side-item-title">Minhas regiões</span><small>Regiões acompanhadas e painel de
+                        alertas.</small></button><button class="side-item" data-page="notificacoes"><span class="side-item-title">Configurações de notificações</span><small>Tipos de alerta e
+                        preferências de recebimento.</small></button>
+<div class="profile-secondary"><button class="side-item" data-page="privacidade"><span class="side-item-title">Privacidade e dados</span><small>Como os
+                        dados são tratados, armazenados e protegidos.</small></button><button class="side-item" data-page="termos"><span class="side-item-title">Termos de uso</span><small>Regras e condições
+                        para utilizar o Toró.</small></button><button class="side-item" data-page="ajuda"><span class="side-item-title">Ajuda e informações</span><small>Dúvidas frequentes, orientações e
+                        contato de suporte.</small></button><button class="side-item" data-page="contato"><span class="side-item-title">Fale Conosco</span><small>Informações de contato e suporte.</small></button>
+</div></div>
+</aside></div>
+<section class="painel main-panel">
+<div aria-live="polite" id="appPages">
+<section class="view" id="page-perfil">
+<div class="titulo-cadastro">
+<div class="texto-titulo">
+<h1>Meu perfil</h1>
+<p>Gerencie suas informações pessoais e preferências da conta.</p>
+</div>
+</div>
+<div class="profile-hero">
+<div class="avatar avatar-large" id="mainAvatar">T</div>
+<div class="grow">
+<h2 id="displayName">Usuário Toró</h2>
+<p id="displayEmail">usuario@email.com</p><span class="pill">Conta local</span>
+</div><button class="botao botao-cadastrar" data-page="editar">Editar perfil</button>
+</div>
+<h2 class="titulo-secao">Dados cadastrados</h2>
+<div class="info-grid">
+<div class="info-card"><small>Nome completo</small><b id="dataName">Usuário Toró</b></div>
+<div class="info-card"><small>E-mail</small><b id="dataEmail">usuario@email.com</b></div>
+<div class="info-card"><small>Telefone</small><b id="dataPhone">Não informado</b></div>
+<div class="info-card"><small>Segurança</small><b>Dados neste
+                                    dispositivo</b><small>Sem autenticação de servidor.</small></div>
+</div>
+</section>
+<section class="view" hidden="" id="page-editar">
+<div class="titulo-cadastro">
+<div class="texto-titulo">
+<h1>Editar perfil</h1>
+<p>Atualize seus dados pessoais.</p>
+</div>
+</div>
+<form id="profileForm">
+<div class="photo-row">
+<div class="avatar avatar-large" id="editAvatar">T</div>
+<div><b>Foto do perfil</b>
+<p>Adicione uma imagem para personalizar sua conta.</p><label class="botao botao-contorno file-label">Adicionar foto<input accept="image/*" hidden="" id="photo" type="file"/></label> <button class="botao botao-contorno" id="removePhoto" type="button">Remover
+                                        foto</button>
+</div>
+</div>
+<div class="grade-formulario"><label>Nome completo<input id="name" maxlength="100" required=""/></label><label>E-mail<input id="email" required="" type="email"/></label><label>Telefone<input id="phone" placeholder="(00) 00000-0000" type="tel"/></label><label hidden="">Nova senha
+                                    (opcional)<input id="password" minlength="6" placeholder="Mínimo de 6 caracteres" type="hidden"/></label></div>
+<p class="muted">Para redefinir a senha de acesso, utilize a recuperação de senha na tela inicial. O e-mail de contato do perfil não altera o e-mail de login.</p>
+<div class="actions"><button class="botao botao-contorno" data-page="perfil" type="button">Cancelar</button><button class="botao botao-cadastrar">Salvar
+                                    alterações</button></div>
+</form>
+</section>
+<section class="view" hidden="" id="page-regiao">
+<div class="titulo-cadastro titulo-regiao-topo">
+<div class="texto-titulo">
+<h1>Regiões cadastradas</h1>
+<p>Acompanhe sua casa, familiares ou endereços importantes durante uma viagem.</p>
+</div><button class="botao botao-cadastrar botao-adicionar-topo" id="jumpAddRegion" type="button">＋ Adicionar região</button>
+</div>
+<section aria-labelledby="titulo-alertas-regiao" class="alertas-regiao" hidden>
+<div class="cabecalho-painel-alertas">
+<div>
+<h2 class="titulo-secao" id="titulo-alertas-regiao">Meu perfil de alertas</h2>
+<p>Acompanhe o estado das ocorrências nas regiões cadastradas.</p>
+</div><span aria-hidden="true" class="icone-painel-alertas">⌁</span>
+</div>
+<div aria-live="polite" class="region-alerts-grid" id="regionAlerts"></div>
+
+</section>
+
+<div class="stack-list" id="regions"></div>
+<section class="form-region-wrap" id="formRegionSection">
+<h2 class="titulo-secao">Adicionar região</h2>
+<p class="muted">Cadastre um endereço para incluí-lo no acompanhamento.</p>
+<form id="regionForm">
+<div class="grade-formulario"><label>Nome do local<input id="rName" placeholder="Ex.: Minha casa" required=""/></label><label>CEP<input id="rCep" placeholder="00000-000"/></label><label>Cidade<input id="rCity" placeholder="Ex.: Contagem" required=""/></label><label>Estado<input id="rState" maxlength="2" placeholder="MG"/></label><label>Bairro<input id="rBairro" required/></label><label class="largura-total">Endereço<input id="rAddress" placeholder="Rua, número, bairro ou ponto de referência"/></label></div>
+<label class="check-row"><input id="rPrimary" type="checkbox"/> Definir como região
+                                    principal</label>
+<div class="actions"><button class="botao botao-cadastrar" id="regionSubmit">Adicionar
+                                        região</button><button class="botao botao-contorno" hidden="" id="cancelRegionEdit" type="button">Cancelar edição</button><button class="botao botao-contorno" id="locate" type="button">Usar localização
+                                        atual</button></div>
+</form>
+</section>
+</section>
+<section class="view" hidden="" id="page-notificacoes">
+<div class="titulo-cadastro">
+<div class="texto-titulo">
+<h1>Configurações de notificações</h1>
+<p>Escolha como receber avisos e quais situações de risco deseja acompanhar.</p>
+</div>
+</div>
+<form id="notifyForm">
+<h2 class="titulo-secao">1. Notificações gerais</h2>
+<div class="setting-list">
+<label class="setting-row"><span><b>Ativar notificações (geral)</b><small>Chave
+                                            principal para ligar ou desligar todas as notificações do
+                                            aplicativo.</small></span><input aria-label="Ativar ou desativar todas as notificações" id="nMaster" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Canais externos (futuro)</b><small>SMS, e-mail e push serão disponibilizados em outra etapa.</small></span><input aria-label="Ativar ou desativar canais de envio" disabled="" id="nChannels" role="switch" title="Indisponível nesta etapa" type="checkbox"/></label>
+<label class="setting-row"><span><b>Notificações push (app/navegador)</b><small>Permitir
+                                            alertas em banners, central de notificações e tela de bloqueio, quando
+                                            suportado.</small></span><input aria-label="Notificações push" disabled="" id="nPush" role="switch" title="Indisponível nesta etapa" type="checkbox"/></label>
+<label class="setting-row"><span><b>Alertas por SMS</b><small>Receber mensagens de texto
+                                            para emergências críticas, quando disponível.</small></span><input aria-label="Alertas por SMS" disabled="" id="nSms" role="switch" title="Indisponível nesta etapa" type="checkbox"/></label>
+<label class="setting-row"><span><b>E-mails informativos</b><small>Receber resumos,
+                                            boletins climáticos e avisos importantes por e-mail.</small></span><input aria-label="E-mails informativos" disabled="" id="nEmail" role="switch" title="Indisponível nesta etapa" type="checkbox"/></label>
+</div>
+<h2 class="titulo-secao">2. Notificações de alertas</h2>
+<div class="setting-list">
+<label class="setting-row"><span><b>Ativar tipos de alerta</b><small>Chave geral para os
+                                            tipos de ocorrência listados abaixo.</small></span><input aria-label="Ativar tipos de alerta" id="nAlertTypes" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Alagamentos</b><small>Acúmulo de água em ruas e
+                                            espaços públicos.</small></span><input aria-label="Alagamentos" id="nFlooding" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Enchentes</b><small>Elevação do nível de rios e
+                                            córregos.</small></span><input aria-label="Enchentes" id="nFloods" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Deslizamentos</b><small>Movimentação de terra em
+                                            encostas.</small></span><input aria-label="Deslizamentos" id="nLandslides" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Quedas de árvores</b><small>Risco ou ocorrência de
+                                            queda de árvores.</small></span><input aria-label="Quedas de árvores" id="nTrees" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Desabamentos</b><small>Colapso de construções ou
+                                            estruturas.</small></span><input aria-label="Desabamentos" id="nCollapse" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Riscos estruturais</b><small>Possíveis danos em
+                                            imóveis e estruturas.</small></span><input aria-label="Riscos estruturais" id="nStructural" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Outros alertas</b><small>Informações relevantes
+                                            sobre situações de risco.</small></span><input aria-label="Outros alertas" id="nOther" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Alertas oficiais e emergências</b><small>Comunicados
+                                            da Defesa Civil e dos órgãos competentes.</small></span><input aria-label="Alertas oficiais e emergências" id="nOfficial" role="switch" type="checkbox"/></label>
+</div>
+<h2 class="titulo-secao">3. Localização e região</h2>
+<p class="muted">Gerencie as áreas monitoradas para receber avisos direcionados.</p>
+<div class="setting-list">
+<div class="region-alert-mode">
+<p class="setting-intro"><b>Como deseja ativar os alertas?</b><small>Escolha uma
+                                            opção. As regiões cadastradas serão sincronizadas automaticamente.</small>
+</p>
+<div class="region-mode-options">
+<label class="region-mode-option"><input id="nRegionModeAll" name="nRegionMode" type="radio" value="all"/><span><b>Ativar alertas de todas as
+                                                    regiões</b><small>Ativa os alertas para todas as regiões atuais e
+                                                    para as que você adicionar futuramente.</small></span></label>
+<label class="region-mode-option"><input id="nRegionModeIndividual" name="nRegionMode" type="radio" value="individual"/><span><b>Ativar
+                                                    alerta por região</b><small>Escolha individualmente quais regiões
+                                                    devem receber alertas.</small></span></label>
+</div>
+</div>
+<section class="region-notification-section">
+<div class="region-section-heading">
+<h3>Região principal</h3><small>Ative ou desative os alertas para sua região
+                                            principal.</small>
+</div>
+<div aria-live="polite" class="notification-region-list" id="nPrimaryRegion"></div>
+</section>
+<section class="region-notification-section">
+<div class="region-section-heading">
+<h3>Regiões acompanhadas</h3><small id="nRegionSummary">Todas as regiões
+                                            cadastradas aparecerão aqui automaticamente.</small>
+</div>
+<div aria-live="polite" class="notification-region-list" id="nRegionList"></div>
+</section>
+<label class="setting-row"><span><b>Raio de proximidade (GPS)</b><small>Distância
+                                            aproximada para considerar um alerta próximo, quando houver suporte à
+                                            localização. Aplica-se a todas as regiões com alertas
+                                            ativados.</small></span><select aria-label="Raio de proximidade" id="nRadius">
+<option value="1">1 km</option>
+<option value="3">3 km</option>
+<option value="5">5 km</option>
+<option value="10">10 km</option>
+<option value="20">20 km</option>
+<option value="50">50 km</option>
+</select></label>
+<p class="muted region-gps-note">O raio é uma preferência salva neste navegador. A
+                                    detecção e o envio de alertas reais dependem de localização disponível e integração
+                                    com fontes oficiais.</p>
+<div class="region-manage-bottom"><button class="botao botao-contorno" data-page="regiao" type="button">Gerenciar regiões</button></div>
+</div>
+<h2 class="titulo-secao">4. Configurações adicionais</h2>
+<p class="muted">Preferências complementares conforme os recursos disponíveis no
+                                dispositivo.</p>
+<div class="setting-list">
+<label class="setting-row"><span><b>Ativar configurações adicionais</b><small>Chave
+                                            geral para som, vibração e comportamento dos avisos.</small></span><input aria-label="Ativar configurações adicionais" id="nExtras" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Som</b><small>Permitir avisos sonoros. <span>Opção
+                                                de toque padrão ou personalizado para emergências (quando
+                                                disponível).</span></small></span><input aria-label="Permitir som" id="nSound" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Vibração</b><small>Permitir alertas por vibração e,
+                                            quando suportado, ajustar padrão ou intensidade.</small></span><input aria-label="Permitir vibração" id="nVibration" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Alertas de emergência</b><small>Receber alertas de nível de risco alto no aplicativo.</small></span><input aria-label="Alertas críticos" id="nCritical" role="switch" type="checkbox"/></label>
+<label class="setting-row"><span><b>Pré-visualização de notificações</b><small>Mostrar o conteúdo das notificações na lista interna.</small></span><input aria-label="Pré-visualização de notificações" id="nPreview" role="switch" type="checkbox"/></label>
+</div>
+<div class="grade-formulario"><label>Nível mínimo de alerta<select id="nLevel"><option value="todos">Todos os níveis</option><option value="atencao">Baixo — Atenção ou superior</option><option value="alerta">Médio — Alerta ou superior</option><option value="emergencia">Alto — Emergência</option></select></label><label>Horário do resumo diário<input id="nTime" type="time" value="08:00"/></label></div>
+<div class="actions"><button class="botao botao-cadastrar" type="submit">Salvar
+                                    preferências</button><button class="botao botao-contorno" disabled="" id="askNotify" type="button">Push externo indisponível nesta etapa</button></div>
+<p aria-live="polite" class="muted" id="notifyStatus" role="status"></p>
+</form><form id="dcNotifyForm" hidden>
+<h2 class="titulo-secao">1. Notificações operacionais</h2><div class="setting-list"><label class="setting-row"><span><b>Ativar notificações</b><small>Receber avisos internos da Defesa Civil.</small></span><input id="dc-nMaster" type="checkbox" role="switch" aria-label="Ativar notificações"></label><label class="setting-row"><span><b>Novas ocorrências</b><small>Receber avisos quando cidadãos registrarem ocorrências para análise e validação.</small></span><input id="dc-dcNew" type="checkbox" role="switch" aria-label="Novas ocorrências"></label><label class="setting-row"><span><b>Atualizações de ocorrências</b><small>Receber avisos quando cidadãos atualizarem ocorrências já registradas.</small></span><input id="dc-dcUpdates" type="checkbox" role="switch" aria-label="Atualizações de ocorrências"></label></div>
+<h2 class="titulo-secao">2. Preferências de recebimento</h2><div class="setting-list"><label class="setting-row"><span><b>Som</b><small>Reproduzir aviso sonoro ao receber notificações.</small></span><input id="dc-nSound" type="checkbox" role="switch" aria-label="Som"></label><label class="setting-row"><span><b>Vibração</b><small>Vibrar ao receber avisos, quando o dispositivo oferecer suporte.</small></span><input id="dc-nVibration" type="checkbox" role="switch" aria-label="Vibração"></label><label class="setting-row"><span><b>Pré-visualização de notificações</b><small>Mostrar o conteúdo das notificações na lista interna.</small></span><input id="dc-nPreview" type="checkbox" role="switch" aria-label="Pré-visualização de notificações"></label></div>
+<div class="actions"><button class="botao botao-cadastrar" type="submit">Salvar preferências</button></div><p id="dcNotifyStatus" class="muted" role="status" aria-live="polite"></p></form>
+</section>
+<section class="view legal" hidden="" id="page-termos">
+<div class="titulo-cadastro"><div class="texto-titulo"><h1>Termos de uso</h1><p>Regras e condições para utilizar o Toró.</p></div></div>
+<h3>1. Finalidade do Toró</h3><p>O Toró reúne informações sobre riscos, alertas, ocorrências e regiões acompanhadas, facilitando a prevenção e a comunicação entre cidadãos e agentes.</p>
+<h3>2. Responsabilidades do usuário</h3><p>Mantenha seus dados atualizados, registre ocorrências com informações corretas e respeite a privacidade de outras pessoas. Não utilize a plataforma para divulgar informações enganosas.</p>
+<h3>3. Responsabilidades do agente</h3><p>Revise as informações antes de emitir alertas, analise as ocorrências recebidas e mantenha os registros atualizados. A conta local não comprova vínculo institucional.</p>
+<h3>4. Segurança e emergências</h3><p>O Toró é uma ferramenta de apoio e não substitui os serviços oficiais de emergência. Siga as orientações das autoridades e não utilize trajetos não validados como garantia de segurança.</p>
+<h3>5. Disponibilidade</h3><p>Mapas e localização dependem de conexão e permissões do dispositivo. A versão atual não garante entrega de alertas em tempo real nem possui autenticação em servidor.</p>
+<h3>6. Atualizações</h3><p>Estas condições são uma proposta para o projeto acadêmico e devem ser revisadas antes de eventual disponibilização pública.</p>
+</section>
+<section class="view legal" hidden="" id="page-privacidade">
+<div class="titulo-cadastro"><div class="texto-titulo"><h1>Privacidade e dados</h1><p>Como os dados são tratados, armazenados e protegidos.</p></div></div>
+<h3>1. Informações utilizadas</h3><p>O Toró utiliza dados de perfil, regiões cadastradas, ocorrências, coordenadas e preferências de notificações para apresentar os recursos de acompanhamento.</p>
+<h3>2. Armazenamento e proteção</h3><p>Os registros da conta são armazenados no LocalStorage deste navegador. Não há autenticação ou armazenamento seguro em servidor. Evite inserir dados sensíveis ou usar computadores compartilhados.</p>
+<h3>3. Localização e serviços de mapa</h3><p>O acesso à localização depende da autorização do navegador. Serviços externos de mapas podem receber coordenadas e consultas de endereço para exibir mapas e calcular trajetos. Você pode revogar a permissão nas configurações do navegador.</p>
+<h3>4. Permissões do dispositivo</h3>
+<div class="setting-list">
+<div class="setting-row"><span><b>Localização</b><small>Permite identificar sua posição quando um recurso solicita acesso.</small></span><button class="botao botao-contorno" id="privacyLoc" type="button">Solicitar</button></div>
+<div class="setting-row"><span><b>Notificações</b><small>Gerencie os avisos internos nas configurações da conta.</small></span><button class="botao botao-contorno" disabled="" id="privacyNot" type="button">Push externo indisponível nesta etapa</button></div>
+</div>
+<h3>5. Gerenciar seus dados</h3><p>Você pode editar seu perfil, exportar seus dados de perfil, regiões e preferências ou redefinir essas informações neste navegador. A redefinição não exclui todos os registros do sistema.</p>
+<div class="actions"><button class="botao botao-contorno" id="export" type="button">Exportar dados (.json)</button><button class="botao botao-danger" id="erase" type="button">Apagar dados locais</button></div>
+<p class="muted" id="privacyStatus" role="status"></p>
+</section>
+<section class="view" hidden="" id="page-ajuda">
+<div class="titulo-cadastro"><div class="texto-titulo"><h1>Ajuda e informações</h1><p>Dúvidas frequentes, orientações e contato de suporte.</p></div></div>
+<h2 class="titulo-secao">Perguntas frequentes</h2><div class="faq-list">
+<details><summary>Como acompanho uma região?</summary><p>Acesse Minhas regiões, escolha Adicionar região, preencha o endereço e salve.</p></details>
+<details><summary>Como registro uma ocorrência?</summary><p>Na área do Usuário, acesse Minhas ocorrências e cadastre o registro com a descrição e a localização disponíveis.</p></details>
+<details><summary>Como acompanho o andamento de uma ocorrência?</summary><p>Consulte Minhas ocorrências para visualizar os detalhes e as atualizações registradas pela Defesa Civil.</p></details>
+<details><summary>Como configuro as notificações?</summary><p>Em Configurações de notificações, selecione os tipos de alerta e as regiões de interesse e salve suas preferências.</p></details>
+<details><summary>Por que o mapa não encontra minha localização?</summary><p>Verifique a conexão e a permissão de localização do navegador. A localização depende do dispositivo e dos serviços de mapa.</p></details>
+<details><summary>Onde ficam meus dados?</summary><p>No navegador utilizado. Consulte Privacidade e dados para conhecer as opções de gerenciamento.</p></details>
+</div>
+</section>
+<section class="view legal" hidden="" id="page-contato">
+<div class="titulo-cadastro"><div class="texto-titulo"><h1>Fale Conosco</h1><p>Envie dúvidas, sugestões, reclamações, elogios e relatos de problemas sobre o Toró.</p></div></div>
+<div class="info-grid"><div class="info-card"><small>Equipe responsável</small><b>Equipe Toró — suporte ao usuário</b></div><div class="info-card"><small>E-mail ilustrativo</small><b>suporte@toro.example</b></div><div class="info-card"><small>Horário previsto de atendimento</small><b>Segunda a sexta, das 8h às 18h</b></div><div class="info-card"><small>Prazo previsto de resposta</small><b>Até dois dias úteis</b></div></div>
+<h3>Como solicitar suporte</h3>
+<form id="support-form">
+<label>Tipo de mensagem<select name="tipo" required><option value="">Selecione uma opção</option><option>Dúvida</option><option>Reclamação</option><option>Sugestão</option><option>Elogio</option><option>Problema técnico</option><option>Outro</option></select></label>
+<label>Assunto<input name="assunto" maxlength="120" required placeholder="Informe o assunto"></label>
+<label>Mensagem<textarea name="mensagem" maxlength="3000" required placeholder="Escreva sua mensagem"></textarea></label>
+<button class="toro-button" type="submit">Registrar mensagem</button>
+<p class="muted">A mensagem será salva neste navegador, sem envio externo. Os contatos e horários são ilustrativos.</p>
+<p id="support-result" role="status" aria-live="polite"></p>
+</form>
+<h3>Contatos de emergência</h3><div class="info-grid"><div class="info-card"><small>Corpo de Bombeiros</small><b>193</b></div><div class="info-card"><small>Defesa Civil</small><b>199</b></div><div class="info-card"><small>SAMU</small><b>192</b></div><div class="info-card"><small>Polícia Militar</small><b>190</b></div></div>
+</section>
+</div></section></div>
+</div><div class="toast" id="toast" role="status"></div></main></div><div hidden="" id="toro-toast" role="status"></div><script src="../js/navigation.js"></script><script src="../js/notificacoes.js"></script><script src="../js/perfil.js"></script><script src="../js/sos.js"></script><script src="../js/back.js"></script><script>document.querySelector(".profile-sidebar-column").append(document.getElementById("toro-back"));
+(()=>{
+ const toggle=document.getElementById('profile-menu-toggle');
+ const closeMenu=()=>toggle.setAttribute('aria-expanded','false');
+ toggle.addEventListener('click',()=>toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true')));
+ document.getElementById('profile-menu-options').addEventListener('click',e=>{if(e.target.closest('[data-page]'))closeMenu()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus()}});
+ const form=document.getElementById('support-form'),result=document.getElementById('support-result');
+ form.addEventListener('submit',e=>{
+  e.preventDefault();const fields=Object.fromEntries(new FormData(form));
+  if(!fields.assunto.trim()||!fields.mensagem.trim()){result.textContent='Preencha o assunto e a mensagem.';return}
+  try{const key='toro_support_messages:'+Toro.owner();const records=Toro.arr(key);Toro.write(key,[...records,{id:Toro.uid(),tipo:fields.tipo,assunto:fields.assunto.trim(),mensagem:fields.mensagem.trim(),data:Toro.now()}]);form.reset();result.textContent='Mensagem registrada neste navegador.';}catch{result.textContent='Não foi possível registrar a mensagem. Tente novamente.';}
+ });
+})();</script></body></html>
